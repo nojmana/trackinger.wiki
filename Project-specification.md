@@ -6,6 +6,7 @@ One can also maintain users (add, remove, display).
 
 # Nice-to-have features
 
-* email notification when new bug is added or status changes
+* user can sort lists via columns
+* user can visit related models pages (from notification to a corresponding bug)
 * displaying list of all notifications connected to a bug
 * users authentication
