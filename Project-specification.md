@@ -7,5 +7,5 @@ One can also maintain users (add, remove, display).
 # Nice-to-have features
 
 * email notification when new bug is added or status changes
-* displaying only a list of bugs assigned to current user
+* displaying list of all notifications connected to a bug
 * users authentication
